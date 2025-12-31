@@ -1,0 +1,12 @@
+# Sales Notes
+
+Upload sales performance reviews, deal notes, procurement bottleneck logs, win/loss analysis, or pipeline reviews here.
+
+**Examples**:
+- Win/Loss Analysis - Q4 2024
+- Enterprise Deal Notes - Account X
+- Sales Performance Review - H2 2024
+- Procurement Bottleneck Log - Major Deals
+- Pipeline Review - Enterprise Segment
+
+After uploading, review these documents and extract patterns in `insights/pattern_summary.md`.
